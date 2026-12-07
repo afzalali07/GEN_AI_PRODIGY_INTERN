@@ -1,0 +1,45 @@
+{
+  "val_entries": 15,
+  "base_model": "gpt2",
+  "finetuned_dir": "C:\\Users\\afzal\\OneDrive\\Desktop\\PROJECTS\\prodigy_intern\\Task 1\\models\\gpt2-finetuned",
+  "base_val_loss": 5.5916,
+  "base_val_perplexity": 268.17,
+  "finetuned_val_loss": 3.9231,
+  "finetuned_val_perplexity": 50.56,
+  "perplexity_reduction_percent": 81.15,
+  "samples": [
+    {
+      "prompt": "[Entry #116 | Sector: Eclipse Observatory]\nObservation:",
+      "outputs": {
+        "base_combined": "[Entry #116 | Sector: Eclipse Observatory]\nObservation: The moon is very close to the center of this field. I have not seen a meteorite as big or large as that one so far in our Solar System (except for what we observe on Earth). There has been only 5 meteors found, but there are at least 6 other known such events; some could be caused by asteroids and comets. In addition to these many more things out there, it will also bring us another new feature which may become clearer if you look carefully around your Sun",
+        "greedy": "[Entry #116 | Sector: Eclipse Observatory]\nObservation: Spectacular solar arrays sweep across the sky like a single beam of light. The telescope's instruments record the faint hum of the sun's magnetic field, while the telescope's instruments record the faint hum of the moon's magnetic field.\nReflection: Every telescope is a mirror of the sky, a mirror of the sky that shines only when the sun shines.",
+        "beam": "[Entry #116 | Sector: Eclipse Observatory]\nObservation: Spectacles cast a faint blue glow across the sky as the sun rises above the horizon.\nReflection: Light shines only when it feels right.",
+        "top_k": "[Entry #116 | Sector: Eclipse Observatory]\nObservation: Flares bounce off glass columns halfway between beams, absorbing shadows as light passes along them.\nReflection: Light shines through the clouds like clouds that are still damp enough that only an ill-suited beacon can return.\nReflection: A single observation and a long night will never change the shape of time.",
+        "top_p": "[Entry #116 | Sector: Eclipse Observatory]\nObservation: Flares bounce off spindly lanterns across the sunlit room while a dim light feeds a flat sunlit lantern toward the lunar surface.\nReflection: Light shines only where the field and sky meet.",
+        "combined": "[Entry #116 | Sector: Eclipse Observatory]\nObservation: Flares bounce off glass columns that drift silently across the sun. Thick air compresses slowly against a flat roof, leaving dust trails behind their sharp edges. Bright stars ripple in silent waves along an arched beam of white starlight; pale bands trace faint echoes like tiny pebbles inside water pools."
+      }
+    },
+    {
+      "prompt": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation:",
+      "outputs": {
+        "base_combined": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation: While the sun is in the upper reaches of a high, black water column, an unusual phenomenon occurs. The blue liquid glows like red light and then it gradually passes through two or three distinct layers until it appears to be at least as bright as that seen by humans\u2014which means you're not seeing anything beyond what's visible on Earth; if you were looking for any indication of this we would have found no sign of life there (although many people may know better than to expect such things).",
+        "greedy": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation: Copper-colored granite boulders rise from the water like a spring tide. A small wooden gate opens onto the narrow channel, revealing a narrow channel that runs through the granite.\nReflection: The sea is a gentle reminder of the calm that keeps the water steady.",
+        "beam": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation: Dry granite boulders hang low above the water's surface, waiting for the tide to return.\nReflection: Water is the most precious thing in the world.",
+        "top_k": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation: Thin-mouthed cedar needles lean against black granite and stone walls, slowing the wind from a steady low as dusk begins to rise. Streams of soft sand drop into the hollow at the foot of the gate.\nReflection: The best part of doing business indoors, even in the warmest days, is not the window; the best part is finding the silence.",
+        "top_p": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation: Thin-mouthed rust moss rustles under high brass gears through misty crevasses. Copper wire slides slowly along the polished granite wall across narrow pebbles that curl beneath the updrafts.\nReflection: Water is often better than glass when it comes from the right source.",
+        "combined": "[Entry #117 | Sector: Sapphire Tidal Lock]\nObservation: Thin-rimmed emeralds catch the sky while low blue water slides smoothly into smooth, damp granite crevices. Sunlight rises quickly across narrow stone lanes that drift silently beneath a bright green misting moon overhead. Drywall is lined with small bands of copper shavings and silver bars around polished glass shards."
+      }
+    },
+    {
+      "prompt": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation:",
+      "outputs": {
+        "base_combined": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation: The first time I saw the two halves of a giant spore-covered creature, it was nearly as large as my head. It's size and shape is very impressive for its age. While there are some small creatures like this on Earth, they're not really big enough to be called giants... well at least we know how long before humans can get into space.... or even just one that has wings.\"\n\n\"Do you want me to go back in your world?\"\n (Neutral",
+        "greedy": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation: Copper-roofed windows mirror the crisp morning air of the courtyard, while the air is crisp and clear.\nReflection: Every room is a mirror of its own inner light.",
+        "beam": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation: Copper-roofed brass doors open into a narrow corridor that leads into the courtyard. A small wooden door slides shut behind a wooden gate.\nReflection: Every room has its own room, and every room must be open to the outside world.",
+        "top_k": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation: Brass trunks slide across the wooden flooring of the room, their polished brass strings moving slowly into the small clump of wood. Light from the lantern rises above the brass window, filling it with bright moonlight.\nReflection: Every brick must be polished before it becomes a stone.",
+        "top_p": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation: Linen glows bright red with lamp-light dimming amber sparks when wet glass hooks into warm amber coils. Moths latch softly into the rickety shingles and head-lamp kegs before nightfall. Copper's crisp copper grates smell like rust dust from the thirteenth century's twilight escorting long illuminations through gold channels.\nReflection: All the bridges hold the balance that keeps each little hearth steady.",
+        "combined": "[Entry #118 | Sector: Clockwork Greenhouse]\nObservation: Brass trays slide across the wooden flooring of a room that looks like it's made out of glass. The steel door slides shut behind us and we climb into our living room, filling only narrow windows with quiet night air before sunset."
+      }
+    }
+  ]
+}

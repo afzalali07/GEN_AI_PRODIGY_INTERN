@@ -1,0 +1,66 @@
+{
+  "base_model": "gpt2",
+  "device": "cpu",
+  "train_entries": 100,
+  "val_entries": 15,
+  "epochs": 5,
+  "batch_size": 4,
+  "learning_rate": 5e-05,
+  "max_length": 112,
+  "seed": 42,
+  "baseline_val_loss": 5.5916,
+  "baseline_val_perplexity": 268.17,
+  "best_val_loss": 3.9231,
+  "best_val_perplexity": 50.56,
+  "final_val_loss": 3.95,
+  "final_val_perplexity": 51.94,
+  "total_training_seconds": 298.93,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": NaN,
+      "val_loss": 5.5916,
+      "val_perplexity": 268.17
+    },
+    {
+      "epoch": 1,
+      "train_loss": 4.8057,
+      "train_perplexity": 122.2,
+      "val_loss": 4.0983,
+      "val_perplexity": 60.23,
+      "epoch_seconds": 62.08
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.6792,
+      "train_perplexity": 39.62,
+      "val_loss": 3.9231,
+      "val_perplexity": 50.56,
+      "epoch_seconds": 59.48
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.2631,
+      "train_perplexity": 26.13,
+      "val_loss": 3.9438,
+      "val_perplexity": 51.62,
+      "epoch_seconds": 58.08
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.089,
+      "train_perplexity": 21.96,
+      "val_loss": 3.9533,
+      "val_perplexity": 52.11,
+      "epoch_seconds": 58.89
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.011,
+      "train_perplexity": 20.31,
+      "val_loss": 3.95,
+      "val_perplexity": 51.94,
+      "epoch_seconds": 58.79
+    }
+  ]
+}
