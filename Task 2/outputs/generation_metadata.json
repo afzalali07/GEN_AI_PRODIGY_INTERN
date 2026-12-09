@@ -1,0 +1,88 @@
+{
+  "model": "segmind/tiny-sd",
+  "scheduler": "dpm++",
+  "device": "cpu",
+  "steps": 15,
+  "guidance_scale": 7.5,
+  "showcase": [
+    {
+      "slug": "observatory_sunset",
+      "file": "observatory_sunset.png",
+      "prompt": "A futuristic brass and glass astronomical observatory perched on a misty mountain peak at sunset, warm golden light, dramatic clouds, highly detailed concept art",
+      "seed": 42,
+      "width": 512,
+      "height": 512,
+      "seconds": 60.45
+    },
+    {
+      "slug": "cyberpunk_rain_alley",
+      "file": "cyberpunk_rain_alley.png",
+      "prompt": "Cyberpunk Tokyo alley at night in light rain, glowing cyan and magenta neon reflections on wet cobblestones, atmospheric mist, ultra detailed digital painting",
+      "seed": 108,
+      "width": 512,
+      "height": 512,
+      "seconds": 59.4
+    },
+    {
+      "slug": "botanical_conservatory",
+      "file": "botanical_conservatory.png",
+      "prompt": "Victorian glass botanical conservatory filled with glowing bioluminescent ferns and copper clockwork irrigation pipes, morning sunbeams, photorealistic editorial art",
+      "seed": 256,
+      "width": 512,
+      "height": 512,
+      "seconds": 59.38
+    },
+    {
+      "slug": "astronaut_coral_planet",
+      "file": "astronaut_coral_planet.png",
+      "prompt": "Lone astronaut standing on an alien shoreline beside glowing turquoise coral formations under a ringed gas giant sky, sci-fi matte painting, crisp details",
+      "seed": 512,
+      "width": 512,
+      "height": 512,
+      "seconds": 59.43
+    }
+  ],
+  "aspect_ratios": [
+    {
+      "aspect_ratio": "1:1",
+      "file": "aspect_1x1.png",
+      "width": 512,
+      "height": 512,
+      "seed": 77,
+      "seconds": 59.58
+    },
+    {
+      "aspect_ratio": "16:9",
+      "file": "aspect_16x9.png",
+      "width": 640,
+      "height": 360,
+      "seed": 77,
+      "seconds": 50.45
+    },
+    {
+      "aspect_ratio": "9:16",
+      "file": "aspect_9x16.png",
+      "width": 360,
+      "height": 640,
+      "seed": 77,
+      "seconds": 51.25
+    }
+  ],
+  "guidance_sweep": [
+    {
+      "guidance_scale": 3.0,
+      "seed": 99,
+      "seconds": 59.61
+    },
+    {
+      "guidance_scale": 7.5,
+      "seed": 99,
+      "seconds": 59.27
+    },
+    {
+      "guidance_scale": 12.0,
+      "seed": 99,
+      "seconds": 59.25
+    }
+  ]
+}
